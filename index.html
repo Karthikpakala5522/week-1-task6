@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Development Task</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="header-bar">
+      <div class="header-text">WEB DEVELOPMENT TASK</div>
+    </header>
+
+    <div class="content-grid">
+      <section class="task-panel">
+        <div class="panel card task-card">
+          <h2>Build a Multi-Section Blog Page</h2>
+          <p class="objective"><strong>Objective:</strong> Create a multi-section blog page using HTML to demonstrate your web development skills, including formatting content, creating links, embedding media, and organizing info.</p>
+        </div>
+
+        <div class="panel card requirement-card">
+          <h3>TASK REQUIREMENTS</h3>
+          <ul>
+            <li>Follow HTML5 structure: <code>&lt;!DOCTYPE html&gt;</code>, <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>, <code>&lt;body&gt;</code></li>
+            <li>Usage of heading tags (h1 to h6), paragraphs, bold, italic, marquee, subscript, superscript, button, image tag &lt;img&gt; with src and alt, table, lists (unordered, ordered, description)</li>
+            <li>Several links: internal (within page), external, downloadable, linking to page (id &amp; #)</li>
+            <li>Embedded media tags: audio, video, iframe</li>
+            <li>Sectioned content: welcome, table of topics, links to read further, media section with a video and audio clip.</li>
+          </ul>
+        </div>
+
+        <div class="panel card instruction-card">
+          <h3>INSTRUCTIONS</h3>
+          <ol>
+            <li>Set up the HTML5 structure: Start by declaring the <code>&lt;!DOCTYPE html&gt;</code> html, <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>, <code>&lt;body&gt;</code></li>
+            <li>Format the Content: Define a header with your blog title, add heading tags for section headings, use <code>&lt;p&gt;</code> tags for paragraphs, and incorporate text formatting (bold, <em>italic</em>, buttons, and a marquee tag).</li>
+            <li>Create Links &amp; Lists: Add unordered, ordered, and description lists, include links: internal, external, and downloadable.</li>
+            <li>Add Images, Tables &amp; Media: Embed an image using the <code>&lt;img&gt;</code> tag, create a table with at least five rows for learning topics, embed a video (<code>&lt;video&gt;</code>), audio (<code>&lt;audio&gt;</code>), and an iframe (<code>&lt;iframe&gt;</code>).</li>
+          </ol>
+        </div>
+
+        <div class="panel card checklist-card">
+          <h3>SUBMISSION CHECKLIST</h3>
+          <ul class="checklist">
+            <li>Use proper HTML5 structure with <code>&lt;!DOCTYPE html&gt;</code>, <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>, and <code>&lt;body&gt;</code></li>
+            <li>Include heading tags, paragraphs, bold, italic, <code>&lt;del&gt;</code>, <code>&lt;mark&gt;</code>, button, marquee, lists, table, image, video, audio, iframe</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="preview-panel">
+        <div class="card preview-card">
+          <div class="preview-header">
+            <h1>My First Blog</h1>
+            <p>Learning HTML Step by Step</p>
+          </div>
+
+          <div class="preview-content">
+            <h2>Welcome to My Blog!</h2>
+            <p>This is a sample paragraph to show how text appears on a webpage.</p>
+            <p><strong>Bold</strong> <em>Italic</em> <del>Deleted</del> <mark>Marked</mark> x<sup>2</sup> x<sup>2</sup></p>
+            <button class="preview-button">Click Me</button>
+            <div class="preview-marquee">** Welcome to My Blog! ***</div>
+          </div>
+
+          <div class="preview-image">
+            <img src="https://images.unsplash.com/photo-1501870190084-c4e8e5e3c8b0?auto=format&fit=crop&w=900&q=70" alt="Illustration of a mountain scene">
+          </div>
+
+          <div class="preview-table">
+            <table>
+              <thead>
+                <tr>
+                  <th>Day</th>
+                  <th>Topic</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Day 1</td><td>HTML Basics</td><td>Done</td></tr>
+                <tr><td>Day 2</td><td>Links &amp; Lists</td><td>In Progress</td></tr>
+                <tr><td>Day 3</td><td>Media</td><td>Pending</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="preview-links">
+            <h3>Read More</h3>
+            <ul>
+              <li><a href="#welcome">About This Blog</a></li>
+              <li><a href="https://www.openai.com" target="_blank" rel="noopener">Visit OpenAI</a></li>
+              <li><a href="notes.txt" download>Download Notes</a></li>
+            </ul>
+          </div>
+
+          <div class="media-section">
+            <h3>Watch &amp; Listen</h3>
+            <div class="media-frame">
+              <video controls poster="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=70">
+                <source src="sample-video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+            </div>
+            <div class="media-frame">
+              <audio controls>
+                <source src="sample-audio.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+              </audio>
+            </div>
+            <div class="media-frame iframe-frame">
+              <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Embedded iframe example" allowfullscreen></iframe>
+              <p class="iframe-caption">This is an iframe example.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</body>
+</html>
